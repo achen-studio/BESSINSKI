@@ -28,7 +28,7 @@ export default function Home() {
             <p data-frame-reveal>Bessinski développe un univers entre indie pop et rock alternatif, porté par des guitares mélodiques et une voix à la sensibilité brute. Un son aux accents nostalgiques, entre douceur et énergie, qui raconte les doutes et les élans du quotidien.</p>
           </div>
           <div className="bess-frame-line" data-frame-reveal aria-hidden="true"><span className="bess-half-circle" /></div>
-          <div className="bess-new-release" data-frame-reveal><span className="bess-release-square" aria-hidden="true" /><span>NOUVEAU MORCEAU<strong>AVANT LA FIN D’UN MONDE<br />/ 01.12.2026</strong></span></div>
+          <div className="bess-new-release" data-frame-reveal><span className="bess-release-square" aria-hidden="true" /><span>NOUVEAU MORCEAU<strong>AVANT LA FIN D’UN MONDE<br />/ 13.01.2027</strong></span></div>
         </BessFrameByFrame>
       </main>
       <BessFooter />
