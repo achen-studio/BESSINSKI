@@ -19,7 +19,7 @@ test("Netlify output routes pages to Nitro and preserves public assets", async (
       await access(new URL(`../dist${asset}`, import.meta.url));
     }
   }
-  await access(new URL("../dist/bess/framebyframe.mp4", import.meta.url));
+  await assert.rejects(access(new URL("../dist/bess/framebyframe.mp4", import.meta.url)), { code: "ENOENT" });
   const missing = await handler(new Request("https://bessinski.test/nonexistent-page"));
   assert.equal(missing.status, 404);
 });

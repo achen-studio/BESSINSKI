@@ -53,9 +53,10 @@ test("server-renders Home and SON with their Figma content and navigation", asyn
   assert.doesNotMatch(homeHtml, /poster="\/bess\/portrait.webp"/);
   assert.match(homeHtml, /<b>STRASBOURG<\/b>/);
   assert.match(homeHtml, /class="bess-frame-section"/);
-  assert.match(homeHtml, /src="\/bess\/framebyframe.mp4"/);
-  assert.match(homeHtml, /preload="none"/);
-  assert.doesNotMatch(homeHtml, /framebyframe-poster/);
+  assert.match(homeHtml, /src="https:\/\/bessinski\.achen\.work\/bess_finale-cut-0412\.mp4"/);
+  assert.doesNotMatch(homeHtml, /src="\/bess\/framebyframe.mp4"/);
+  assert.match(homeHtml, /preload="auto"/);
+  assert.match(homeHtml, /poster="\/bess\/framebyframe-poster\.jpg"/);
   await access(new URL('../public/bess/framebyframe-poster.jpg', import.meta.url));
   assert.match(homeHtml, /<canvas[^>]+class="bess-hero-canvas"/);
   assert.equal([...homeHtml.matchAll(/aria-label="Afficher /g)].length, 4);
