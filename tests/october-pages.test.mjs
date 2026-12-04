@@ -15,7 +15,11 @@ test("all four Figma song pages render their own video, lyrics and images", asyn
     assert.ok(html.includes(`/bess/${song.cover}.webp`), 'page keeps the home cover');
     assert.match(html, /<img[^>]*class="bess-song-hero-image"[^>]*decoding="sync"/, 'hero photo paints with the destination document');
     for (const image of song.images.slice(1)) {
-      assert.ok(html.includes(`/bess/${image.name}.webp`), image.name);
+      const expected = await readFile(new URL(`../public/bess/${image.name}.webp`, import.meta.url));
+      const renderedSources = [...html.matchAll(/src="((?:https:\/\/bessinski\.achen\.work)?\/bess\/[^" ]+\.webp)"/g)].map(match => new URL(match[1], "https://bessinski.test").pathname);
+      const identical = await Promise.all(renderedSources.map(async source =>
+        expected.equals(await readFile(new URL(`../public${source}`, import.meta.url)))));
+      assert.ok(identical.some(Boolean), `${image.name}: identical image bytes must still be rendered`);
       await access(new URL(`../public/bess/${image.name}.webp`, import.meta.url));
     }
   }

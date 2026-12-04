@@ -1,0 +1,6026 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/",
+    "warm": false,
+    "requests": 52,
+    "bytes": 11611603,
+    "netlifyBytes": 1935086,
+    "netlifyRequests": 41,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/",
+        "type": "Document",
+        "bytes": 13243,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 49442,
+        "received": 49240,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-background.webp",
+        "type": "Image",
+        "bytes": 57920,
+        "received": 57718,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessHomeHero-C6qR9_G7.js",
+        "type": "Script",
+        "bytes": 4425,
+        "received": 4195,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/gsap-BK7HvZCN.js",
+        "type": "Script",
+        "bytes": 27259,
+        "received": 27028,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/hero-motion-CG4mX1FH.js",
+        "type": "Script",
+        "bytes": 637,
+        "received": 408,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessFrameByFrame-UxIa50I1.js",
+        "type": "Script",
+        "bytes": 18841,
+        "received": 18610,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5452,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/framebyframe-poster.jpg",
+        "type": "Image",
+        "bytes": 121967,
+        "received": 121764,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 0,
+        "received": 0,
+        "status": 206,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/le-ciel-pleure-de-lor?_rsc",
+        "type": "Fetch",
+        "bytes": 8772,
+        "received": 8277,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/rever-tue?_rsc",
+        "type": "Fetch",
+        "bytes": 8882,
+        "received": 8399,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son?_rsc",
+        "type": "Fetch",
+        "bytes": 8809,
+        "received": 8338,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/sormoi2moi?_rsc",
+        "type": "Fetch",
+        "bytes": 8476,
+        "received": 7992,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/hero-scene-Cs9VLHZa.js",
+        "type": "Script",
+        "bytes": 2258,
+        "received": 2028,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/three.module-G4WrOwgK.js",
+        "type": "Script",
+        "bytes": 131316,
+        "received": 131084,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 72594,
+        "received": 72392,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 739843,
+        "received": 739640,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 256405,
+        "received": 256202,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-background.webp",
+        "type": "Image",
+        "bytes": 29010,
+        "received": 28808,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi-background.webp",
+        "type": "Image",
+        "bytes": 65922,
+        "received": 65720,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 22685,
+        "received": 22394,
+        "status": 206,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 9647728,
+        "received": 9647728,
+        "status": 206,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 652,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/",
+    "warm": true,
+    "requests": 51,
+    "bytes": 48526,
+    "netlifyBytes": 48182,
+    "netlifyRequests": 5,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/",
+        "type": "Document",
+        "bytes": 13243,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-background.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessHomeHero-C6qR9_G7.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/gsap-BK7HvZCN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/hero-motion-CG4mX1FH.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessFrameByFrame-UxIa50I1.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/framebyframe-poster.jpg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 0,
+        "received": 0,
+        "status": 206,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 0,
+        "received": 0,
+        "status": 206,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/le-ciel-pleure-de-lor?_rsc",
+        "type": "Fetch",
+        "bytes": 8772,
+        "received": 8277,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/rever-tue?_rsc",
+        "type": "Fetch",
+        "bytes": 8882,
+        "received": 8399,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son?_rsc",
+        "type": "Fetch",
+        "bytes": 8809,
+        "received": 8338,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/sormoi2moi?_rsc",
+        "type": "Fetch",
+        "bytes": 8476,
+        "received": 7992,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 0,
+        "received": 0,
+        "status": 206,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/hero-scene-Cs9VLHZa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/three.module-G4WrOwgK.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 344,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-background.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi-background.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/son",
+    "warm": false,
+    "requests": 34,
+    "bytes": 715285,
+    "netlifyBytes": 709177,
+    "netlifyRequests": 29,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son",
+        "type": "Document",
+        "bytes": 15628,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 49442,
+        "received": 49240,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 688,
+        "received": 459,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 1066,
+        "received": 837,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5451,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/j8LbANIbjDE?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/portrait-lyrics-test-BcG5Hjdr.js",
+        "type": "Script",
+        "bytes": 4768,
+        "received": 4538,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/three.module-G4WrOwgK.js",
+        "type": "Script",
+        "bytes": 131316,
+        "received": 131084,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/silhouette-rain-reference.jpg",
+        "type": "Image",
+        "bytes": 197204,
+        "received": 197001,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 657,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/son",
+    "warm": true,
+    "requests": 33,
+    "bytes": 15971,
+    "netlifyBytes": 15628,
+    "netlifyRequests": 1,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son",
+        "type": "Document",
+        "bytes": 15628,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/j8LbANIbjDE?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/portrait-lyrics-test-BcG5Hjdr.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/three.module-G4WrOwgK.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/silhouette-rain-reference.jpg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 343,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/son/rever-tue",
+    "warm": false,
+    "requests": 32,
+    "bytes": 407275,
+    "netlifyBytes": 401166,
+    "netlifyRequests": 27,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/rever-tue",
+        "type": "Document",
+        "bytes": 15628,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 72594,
+        "received": 72392,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 688,
+        "received": 459,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 1066,
+        "received": 837,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5452,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/OuijcJcRuo8?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 2125,
+        "received": 1895,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 657,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/son/rever-tue",
+    "warm": true,
+    "requests": 31,
+    "bytes": 15974,
+    "netlifyBytes": 15628,
+    "netlifyRequests": 1,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/rever-tue",
+        "type": "Document",
+        "bytes": 15628,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/OuijcJcRuo8?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 346,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/son/sormoi2moi",
+    "warm": false,
+    "requests": 32,
+    "bytes": 590283,
+    "netlifyBytes": 584174,
+    "netlifyRequests": 27,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/sormoi2moi",
+        "type": "Document",
+        "bytes": 14825,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 256405,
+        "received": 256202,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 688,
+        "received": 459,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 1066,
+        "received": 837,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5449,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/wZmVXoRGWPI?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 2125,
+        "received": 1895,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 660,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/son/sormoi2moi",
+    "warm": true,
+    "requests": 31,
+    "bytes": 15166,
+    "netlifyBytes": 14825,
+    "netlifyRequests": 1,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/sormoi2moi",
+        "type": "Document",
+        "bytes": 14825,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/wZmVXoRGWPI?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 341,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/son/le-ciel-pleure-de-lor",
+    "warm": false,
+    "requests": 32,
+    "bytes": 1074439,
+    "netlifyBytes": 1068335,
+    "netlifyRequests": 27,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/le-ciel-pleure-de-lor",
+        "type": "Document",
+        "bytes": 15548,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 739843,
+        "received": 739640,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 688,
+        "received": 459,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 1066,
+        "received": 837,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5450,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/yBSnG1gVbK0?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 2125,
+        "received": 1895,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 654,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/son/le-ciel-pleure-de-lor",
+    "warm": true,
+    "requests": 31,
+    "bytes": 15890,
+    "netlifyBytes": 15548,
+    "netlifyRequests": 1,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/le-ciel-pleure-de-lor",
+        "type": "Document",
+        "bytes": 15548,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/yBSnG1gVbK0?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 342,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/",
+    "warm": false,
+    "requests": 52,
+    "bytes": 11594142,
+    "netlifyBytes": 1834444,
+    "netlifyRequests": 41,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/",
+        "type": "Document",
+        "bytes": 13243,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 49442,
+        "received": 49240,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-background-960.webp",
+        "type": "Image",
+        "bytes": 22370,
+        "received": 22168,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessHomeHero-C6qR9_G7.js",
+        "type": "Script",
+        "bytes": 4425,
+        "received": 4195,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/gsap-BK7HvZCN.js",
+        "type": "Script",
+        "bytes": 27259,
+        "received": 27028,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/hero-motion-CG4mX1FH.js",
+        "type": "Script",
+        "bytes": 637,
+        "received": 408,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessFrameByFrame-UxIa50I1.js",
+        "type": "Script",
+        "bytes": 18841,
+        "received": 18610,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5451,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/framebyframe-poster.jpg",
+        "type": "Image",
+        "bytes": 121967,
+        "received": 121764,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 64803,
+        "received": 64803,
+        "status": 206,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/le-ciel-pleure-de-lor?_rsc",
+        "type": "Fetch",
+        "bytes": 8772,
+        "received": 8277,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/rever-tue?_rsc",
+        "type": "Fetch",
+        "bytes": 8882,
+        "received": 8399,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son?_rsc",
+        "type": "Fetch",
+        "bytes": 8809,
+        "received": 8338,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/sormoi2moi?_rsc",
+        "type": "Fetch",
+        "bytes": 8476,
+        "received": 7992,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/hero-scene-Cs9VLHZa.js",
+        "type": "Script",
+        "bytes": 2258,
+        "received": 2028,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/three.module-G4WrOwgK.js",
+        "type": "Script",
+        "bytes": 131316,
+        "received": 131084,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 72594,
+        "received": 72392,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 739843,
+        "received": 739640,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 256405,
+        "received": 256202,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-background-960.webp",
+        "type": "Image",
+        "bytes": 12448,
+        "received": 12246,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi-background-960.webp",
+        "type": "Image",
+        "bytes": 17392,
+        "received": 17190,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 22688,
+        "received": 22394,
+        "status": 206,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 9666096,
+        "received": 9665830,
+        "status": 206,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 660,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/",
+    "warm": true,
+    "requests": 51,
+    "bytes": 48522,
+    "netlifyBytes": 48182,
+    "netlifyRequests": 5,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/",
+        "type": "Document",
+        "bytes": 13243,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-background-960.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessHomeHero-C6qR9_G7.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/gsap-BK7HvZCN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/hero-motion-CG4mX1FH.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessFrameByFrame-UxIa50I1.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/framebyframe-poster.jpg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 0,
+        "received": 0,
+        "status": 206,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 0,
+        "received": 0,
+        "status": 206,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/le-ciel-pleure-de-lor?_rsc",
+        "type": "Fetch",
+        "bytes": 8772,
+        "received": 8277,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/rever-tue?_rsc",
+        "type": "Fetch",
+        "bytes": 8882,
+        "received": 8399,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son?_rsc",
+        "type": "Fetch",
+        "bytes": 8809,
+        "received": 8338,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/son/sormoi2moi?_rsc",
+        "type": "Fetch",
+        "bytes": 8476,
+        "received": 7992,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://bessinski.achen.work/bess_finale-cut-0412.mp4",
+        "type": "Media",
+        "bytes": 0,
+        "received": 0,
+        "status": 206,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/hero-scene-Cs9VLHZa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/three.module-G4WrOwgK.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-background-960.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi-background-960.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 340,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/son",
+    "warm": false,
+    "requests": 34,
+    "bytes": 715288,
+    "netlifyBytes": 709177,
+    "netlifyRequests": 29,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son",
+        "type": "Document",
+        "bytes": 15628,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 49442,
+        "received": 49240,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 688,
+        "received": 459,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 1066,
+        "received": 837,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5456,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/j8LbANIbjDE?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/portrait-lyrics-test-BcG5Hjdr.js",
+        "type": "Script",
+        "bytes": 4768,
+        "received": 4538,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/three.module-G4WrOwgK.js",
+        "type": "Script",
+        "bytes": 131316,
+        "received": 131084,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/silhouette-rain-reference.jpg",
+        "type": "Image",
+        "bytes": 197204,
+        "received": 197001,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 655,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/son",
+    "warm": true,
+    "requests": 33,
+    "bytes": 15964,
+    "netlifyBytes": 15628,
+    "netlifyRequests": 1,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son",
+        "type": "Document",
+        "bytes": 15628,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/laisse-aller-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/j8LbANIbjDE?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/portrait-lyrics-test-BcG5Hjdr.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/three.module-G4WrOwgK.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/silhouette-rain-reference.jpg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 336,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/son/rever-tue",
+    "warm": false,
+    "requests": 32,
+    "bytes": 407267,
+    "netlifyBytes": 401166,
+    "netlifyRequests": 27,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/rever-tue",
+        "type": "Document",
+        "bytes": 15628,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 72594,
+        "received": 72392,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 688,
+        "received": 459,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 1066,
+        "received": 837,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5449,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/OuijcJcRuo8?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 2125,
+        "received": 1895,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 652,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/son/rever-tue",
+    "warm": true,
+    "requests": 31,
+    "bytes": 15969,
+    "netlifyBytes": 15628,
+    "netlifyRequests": 1,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/rever-tue",
+        "type": "Document",
+        "bytes": 15628,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/rever-tue-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/OuijcJcRuo8?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 341,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/son/sormoi2moi",
+    "warm": false,
+    "requests": 32,
+    "bytes": 590276,
+    "netlifyBytes": 584174,
+    "netlifyRequests": 27,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/sormoi2moi",
+        "type": "Document",
+        "bytes": 14825,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 256405,
+        "received": 256202,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 688,
+        "received": 459,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 1066,
+        "received": 837,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5448,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/wZmVXoRGWPI?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 2125,
+        "received": 1895,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 654,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/son/sormoi2moi",
+    "warm": true,
+    "requests": 31,
+    "bytes": 15169,
+    "netlifyBytes": 14825,
+    "netlifyRequests": 1,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/sormoi2moi",
+        "type": "Document",
+        "bytes": 14825,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/sormoi2moi-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 344,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/wZmVXoRGWPI?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/son/le-ciel-pleure-de-lor",
+    "warm": false,
+    "requests": 32,
+    "bytes": 1074446,
+    "netlifyBytes": 1068335,
+    "netlifyRequests": 27,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/le-ciel-pleure-de-lor",
+        "type": "Document",
+        "bytes": 15548,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 13410,
+        "received": 13208,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 739843,
+        "received": 739640,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 3694,
+        "received": 3471,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 12209,
+        "received": 11985,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 52601,
+        "received": 52370,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 651,
+        "received": 422,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 59327,
+        "received": 59096,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 1211,
+        "received": 982,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 596,
+        "received": 367,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 757,
+        "received": 528,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 688,
+        "received": 459,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 3073,
+        "received": 2843,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 1460,
+        "received": 1230,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 2016,
+        "received": 1786,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 1066,
+        "received": 837,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 5454,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/yBSnG1gVbK0?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 956,
+        "received": 729,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 1856,
+        "received": 1628,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 1069,
+        "received": 842,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 2049,
+        "received": 1821,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 539,
+        "received": 312,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 1129,
+        "received": 902,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 47198,
+        "received": 46996,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 50910,
+        "received": 50708,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 51510,
+        "received": 51308,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 2125,
+        "received": 1895,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 657,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 844,
+        "received": 617,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/son/le-ciel-pleure-de-lor",
+    "warm": true,
+    "requests": 31,
+    "bytes": 15895,
+    "netlifyBytes": 15548,
+    "netlifyRequests": 1,
+    "rows": [
+      {
+        "url": "http://127.0.0.1:4176/son/le-ciel-pleure-de-lor",
+        "type": "Document",
+        "bytes": 15548,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/condenso.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/le-ciel-pleure-de-lor-cover-oct28.webp",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/index.C4yGfwHX.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/css/bess.BXiUn_Xn.css",
+        "type": "Stylesheet",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/index-BgX_qHzJ.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/framework-BgSIrAUN.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/navigation-errors-Z9ybshnb.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/layout-segment-context-AwVzmk2Q.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessPageMotion-DuDC6ryi.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessSongCover-D2m-tiPy.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/cover-handoff-CIBgWuOt.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/Icon-CB8LCPRa.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessMenu-ufY0jmlM.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/BessLyrics-W_1V-SZV.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://cloud.umami.is/script.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/spotify.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/apple.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/deezer.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/itunes.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/tidal.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/bess/eye.svg",
+        "type": "Image",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://www.youtube-nocookie.com/embed/yBSnG1gVbK0?controls=1&playsinline=1&rel=0",
+        "type": "Document",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/anton.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/fonts/roboto-condensed-light.woff2",
+        "type": "Font",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/_next/static/chunks/scattered-lyrics-test-A1HffHtW.js",
+        "type": "Script",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "https://gateway.umami.is/api/send",
+        "type": "Fetch",
+        "bytes": 347,
+        "received": 53,
+        "status": 200,
+        "cache": false
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      },
+      {
+        "url": "http://127.0.0.1:4176/favicon.svg",
+        "type": "Other",
+        "bytes": 0,
+        "received": 0,
+        "status": 200,
+        "cache": true
+      }
+    ]
+  }
+]

@@ -1,5 +1,6 @@
 /* Native navigation avoids the vinext client-router failure in the Netlify build. */
 /* eslint-disable @next/next/no-html-link-for-pages */
+import { mediaAsset, mediaCrossOrigin } from "./media-assets";
 import type { CSSProperties } from "react";
 import { ArrowUp, ArrowUpRight, ArrowRight, FaceSlightlySmiling } from "lucide-react";
 import { artistLinks, artistListeningLinks, listeningLinks, releases } from "./bess-content";
@@ -19,10 +20,19 @@ export const photoBox: Record<string, [number, number]> = {
 };
 
 export function Photo({ name, alt = "", className = "", eager = false, decoding = "async" }: { name: string; alt?: string; className?: string; eager?: boolean; decoding?: "async" | "sync" | "auto" }) {
+  // These exports are byte-identical: keep dimensions/layout, reuse the URL.
+  const aliases: Record<string, string> = {
+    "laisse-aller-oct28-0": "laisse-aller-cover-oct28",
+    "le-ciel-pleure-de-lor-oct28-0": "le-ciel-pleure-de-lor-cover-oct28",
+    "sormoi2moi-oct28-0": "sormoi2moi-cover-oct28",
+    "rever-tue-oct28-3": "rever-tue-cover-oct28",
+    "rever-tue-oct28-1": "rever-tue-oct28-0",
+  };
+  const source = aliases[name] ?? name;
   const box = photoBox[name];
   // These local WebP assets are already resized and compressed from the Figma originals.
   // eslint-disable-next-line @next/next/no-img-element
-  return <img src={`/bess/${name}.webp`} srcSet={name.endsWith('-background') ? `/bess/${name}-960.webp 960w, /bess/${name}.webp 1920w, /bess/${name}-2560.webp 2560w` : undefined} sizes={name.endsWith('-background') ? "100vw" : undefined} alt={alt} className={className} width={box?.[0]} height={box?.[1]} loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : "low"} decoding={decoding} draggable={false} />;
+  return <img crossOrigin={mediaCrossOrigin(`${source}.webp`)} src={mediaAsset(`${source}.webp`)} srcSet={name.endsWith('-background') ? `/bess/${name}-960.webp 960w, /bess/${name}.webp 1920w, /bess/${name}-2560.webp 2560w` : undefined} sizes={name.endsWith('-background') ? "100vw" : undefined} alt={alt} className={className} width={box?.[0]} height={box?.[1]} loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : "low"} decoding={decoding} draggable={false} />;
 }
 
 export function RollingLabel({ children }: { children: string }) {

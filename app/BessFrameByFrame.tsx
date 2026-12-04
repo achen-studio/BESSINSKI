@@ -28,6 +28,10 @@ export function BessFrameByFrame({ children }: { children: ReactNode }) {
     let priming = false;
     let primed = false;
     const seek = () => {
+      if (!alive) return;
+      // History restoration can leave the scrub tween ahead of the actual page.
+      // Never show an advanced frame before the section reaches its sticky top.
+      if (section.getBoundingClientRect().top > 0) target = 0;
       if (!priming && !media.seeking && Number.isFinite(media.duration) && media.duration > 0) {
         const time = Math.max(0.001, target * Math.max(0, media.duration - 1 / 30));
         if (Math.abs(media.currentTime - time) > 1 / 60) media.currentTime = time;
@@ -57,6 +61,17 @@ export function BessFrameByFrame({ children }: { children: ReactNode }) {
     media.addEventListener("loadedmetadata", seek);
     media.addEventListener("loadeddata", seek);
     media.addEventListener("seeked", seek);
+    const resetBeforeSticky = () => {
+      if (section.getBoundingClientRect().top > 0) seek();
+    };
+    const restore = () => {
+      if (!alive) return;
+      media.pause();
+      ScrollTrigger.refresh();
+      resetBeforeSticky();
+    };
+    window.addEventListener('scroll', resetBeforeSticky, { passive: true });
+    window.addEventListener('pageshow', restore);
     motion.add("(prefers-reduced-motion: no-preference)", () => {
       const progress = { value: 0 };
       const timeline = gsap.timeline({ scrollTrigger: { trigger: section, start: "top top", end: "bottom bottom", scrub: .3, invalidateOnRefresh: true } });
@@ -66,7 +81,7 @@ export function BessFrameByFrame({ children }: { children: ReactNode }) {
       });
       return () => { timeline.scrollTrigger?.kill(); timeline.kill(); };
     }, section);
-    return () => { alive = false; visible.disconnect(); section.removeEventListener('touchstart', prime); media.pause(); window.removeEventListener('resize', fitTitle); motion.revert(); media.removeEventListener("loadedmetadata", seek); media.removeEventListener("loadeddata", seek); media.removeEventListener("seeked", seek); };
+    return () => { alive = false; visible.disconnect(); section.removeEventListener('touchstart', prime); media.pause(); window.removeEventListener('scroll', resetBeforeSticky); window.removeEventListener('pageshow', restore); window.removeEventListener('resize', fitTitle); motion.revert(); media.removeEventListener("loadedmetadata", seek); media.removeEventListener("loadeddata", seek); media.removeEventListener("seeked", seek); };
   }, []);
   return <section ref={root} className="bess-frame-section" id="about" aria-labelledby="about-heading">
     <noscript><style>{'.bess-frame-scene [data-frame-reveal]{opacity:1!important;visibility:visible!important}'}</style></noscript>

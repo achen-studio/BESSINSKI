@@ -17,5 +17,11 @@ export default defineConfig({
   server: isCodexSeatbeltSandbox
     ? { watch: { useFsEvents: false, usePolling: true } }
     : undefined,
-  plugins: [vinext(), nitro()],
+  plugins: [vinext(), nitro({ routeRules: {
+    "/": { isr: 3600 },
+    "/son": { isr: 3600 },
+    "/son/rever-tue": { isr: 3600 },
+    "/son/sormoi2moi": { isr: 3600 },
+    "/son/le-ciel-pleure-de-lor": { isr: 3600 },
+  } })],
 });

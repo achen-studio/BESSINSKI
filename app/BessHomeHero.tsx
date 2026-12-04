@@ -1,5 +1,6 @@
 "use client";
 
+import { mediaAsset, mediaCrossOrigin } from "./media-assets";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { useRouter } from "next/navigation";
 import { Circle } from "lucide-react";
@@ -171,7 +172,7 @@ export function BessHomeHero() {
       if (cancelled || scene.current || element.dataset.pair !== "ready") return;
       import("./hero-scene").then(({ createHeroScene }) => {
         if (cancelled || scene.current || !canvas.current || !hero.current || !cover.current) return;
-        scene.current = createHeroScene(canvas.current, hero.current, cover.current, heroSlides.map(slide => `/bess/${slide.image}.webp`), activeRef.current, setReady, (timeline, index, reduced) => backdrop.current?.select(timeline, index, reduced));
+        scene.current = createHeroScene(canvas.current, hero.current, cover.current, heroSlides.map(slide => mediaAsset(`${slide.image}.webp`)), activeRef.current, setReady, (timeline, index, reduced) => backdrop.current?.select(timeline, index, reduced));
       }).catch(() => { /* The accessible image slider remains usable without WebGL. */ });
     };
     const observer = new MutationObserver(start);
@@ -262,7 +263,7 @@ export function BessHomeHero() {
         }} aria-label={`Afficher ${slide.title}`} aria-pressed={active === index} title={slide.title}>
           <span className="bess-thumbnail-image">{thumbs && (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={`/bess/${slide.image}.webp`} alt="" width={photoBox[slide.image][0]} height={photoBox[slide.image][1]} loading="lazy" fetchPriority="low" decoding="async" draggable={false} onLoad={event => event.currentTarget.classList.add("is-ready")} />
+            <img crossOrigin={mediaCrossOrigin(`${slide.image}.webp`)} src={mediaAsset(`${slide.image}.webp`)} alt="" width={photoBox[slide.image][0]} height={photoBox[slide.image][1]} loading="lazy" fetchPriority="low" decoding="async" draggable={false} onLoad={event => event.currentTarget.classList.add("is-ready")} />
           )}<span className="bess-thumbnail-marker">play</span>{index === 1 && <span className="bess-thumbnail-new">new</span>}</span>
           <span className="bess-thumbnail-line" />
         </button>)}

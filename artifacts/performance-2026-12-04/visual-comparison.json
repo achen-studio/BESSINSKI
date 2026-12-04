@@ -1,0 +1,62 @@
+[
+  {
+    "width": 1440,
+    "route": "/",
+    "sameDimensions": true,
+    "changedPixelPercent": 0.061265432098765435
+  },
+  {
+    "width": 1440,
+    "route": "/son",
+    "sameDimensions": true,
+    "changedPixelPercent": 0
+  },
+  {
+    "width": 1440,
+    "route": "/son/rever-tue",
+    "sameDimensions": true,
+    "changedPixelPercent": 0
+  },
+  {
+    "width": 1440,
+    "route": "/son/sormoi2moi",
+    "sameDimensions": true,
+    "changedPixelPercent": 0.00038580246913580245
+  },
+  {
+    "width": 1440,
+    "route": "/son/le-ciel-pleure-de-lor",
+    "sameDimensions": true,
+    "changedPixelPercent": 0
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "sameDimensions": true,
+    "changedPixelPercent": 0.1581196581196581
+  },
+  {
+    "width": 390,
+    "route": "/son",
+    "sameDimensions": true,
+    "changedPixelPercent": 0
+  },
+  {
+    "width": 390,
+    "route": "/son/rever-tue",
+    "sameDimensions": true,
+    "changedPixelPercent": 0
+  },
+  {
+    "width": 390,
+    "route": "/son/sormoi2moi",
+    "sameDimensions": true,
+    "changedPixelPercent": 0
+  },
+  {
+    "width": 390,
+    "route": "/son/le-ciel-pleure-de-lor",
+    "sameDimensions": true,
+    "changedPixelPercent": 0
+  }
+]

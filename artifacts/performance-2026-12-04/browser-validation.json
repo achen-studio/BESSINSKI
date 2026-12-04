@@ -1,0 +1,68 @@
+[
+  {
+    "mobile": false,
+    "transitionDestination": "http://127.0.0.1:4178/son",
+    "errors": []
+  },
+  {
+    "mobile": false,
+    "route": "/son",
+    "broken": [],
+    "horizontalOverflow": false,
+    "video": "https://www.youtube-nocookie.com/embed/j8LbANIbjDE?controls=1&playsinline=1&rel=0"
+  },
+  {
+    "mobile": false,
+    "route": "/son/rever-tue",
+    "broken": [],
+    "horizontalOverflow": false,
+    "video": "https://www.youtube-nocookie.com/embed/OuijcJcRuo8?controls=1&playsinline=1&rel=0"
+  },
+  {
+    "mobile": false,
+    "route": "/son/sormoi2moi",
+    "broken": [],
+    "horizontalOverflow": false,
+    "video": "https://www.youtube-nocookie.com/embed/wZmVXoRGWPI?controls=1&playsinline=1&rel=0"
+  },
+  {
+    "mobile": false,
+    "route": "/son/le-ciel-pleure-de-lor",
+    "broken": [],
+    "horizontalOverflow": false,
+    "video": "https://www.youtube-nocookie.com/embed/yBSnG1gVbK0?controls=1&playsinline=1&rel=0"
+  },
+  {
+    "mobile": true,
+    "transitionDestination": "http://127.0.0.1:4178/son",
+    "errors": []
+  },
+  {
+    "mobile": true,
+    "route": "/son",
+    "broken": [],
+    "horizontalOverflow": false,
+    "video": "https://www.youtube-nocookie.com/embed/j8LbANIbjDE?controls=1&playsinline=1&rel=0"
+  },
+  {
+    "mobile": true,
+    "route": "/son/rever-tue",
+    "broken": [],
+    "horizontalOverflow": false,
+    "video": "https://www.youtube-nocookie.com/embed/OuijcJcRuo8?controls=1&playsinline=1&rel=0"
+  },
+  {
+    "mobile": true,
+    "route": "/son/sormoi2moi",
+    "broken": [],
+    "horizontalOverflow": false,
+    "video": "https://www.youtube-nocookie.com/embed/wZmVXoRGWPI?controls=1&playsinline=1&rel=0"
+  },
+  {
+    "mobile": true,
+    "route": "/son/le-ciel-pleure-de-lor",
+    "broken": [],
+    "horizontalOverflow": false,
+    "video": "https://www.youtube-nocookie.com/embed/yBSnG1gVbK0?controls=1&playsinline=1&rel=0"
+  }
+]

@@ -1,4 +1,5 @@
 import * as THREE from "three";
+import { loadHeroImage } from "./hero-images";
 import { createHeroMotion, type HeroPresentation } from "./hero-motion";
 
 const vertexShader = `
@@ -139,13 +140,11 @@ export function createHeroScene(canvas: HTMLCanvasElement, hero: HTMLElement, co
   canvas.addEventListener("webglcontextlost", onLost);
   canvas.addEventListener("webglcontextrestored", onRestored);
 
-  const loader = new THREE.TextureLoader();
   Promise.all(sources.map(async (source, index) => {
-    const texture = await loader.loadAsync(source);
-    try {
-      await (texture.image as HTMLImageElement).decode();
-    } catch (error) { texture.dispose(); throw error; }
-    if (disposed) { texture.dispose(); return; }
+    const image = await loadHeroImage(source);
+    if (disposed) return;
+    const texture = new THREE.Texture(image);
+    texture.needsUpdate = true;
     texture.colorSpace = THREE.SRGBColorSpace;
     texture.minFilter = THREE.LinearFilter;
     texture.generateMipmaps = false;
